@@ -10,4 +10,8 @@ ingress:
       connectTimeout: 30s
       keepAliveConnections: 20
       keepAliveTimeout: 90s
+
+  - hostname: ad.lkeros.top
+    service: ssh://127.0.0.1:2222
+
   - service: http_status:404
